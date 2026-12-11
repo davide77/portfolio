@@ -8,10 +8,10 @@ import { CV_PDF_PATH } from "@/constants/config";
 
 export const ABOUT_STRIP = {
   eyebrow: "06 · About · the one-paragraph version",
-  headline: "Product Engineer. Twenty years deep. My own studio now.",
+  headline: "Senior frontend and product engineer. Twenty years deep. My own consultancy now.",
   paragraphs: [
-    "I help founders and ambitious brands turn ideas into digital products people love to use, combining product thinking, design systems and modern frontend engineering. Twenty-plus years in high-traffic web, React, Next.js and TypeScript as home ground, and I love the moment a complex multi-step product finally feels effortless.",
-    "What sets me apart is range. I architect a 12-step financial lending platform one day and build a Shopify storefront the next. Through Origin Social I now lead product strategy, engineering and design across a portfolio, and I'm building Nannynow.co.uk end to end. Shipping product is the senior bar.",
+    "Twenty-plus years of commercial delivery for Sky, Estée Lauder, Liberty Global, Bristol City Council, EE and A+E Networks. I architect and ship enterprise-scale React and TypeScript platforms, set frontend standards that teams adopt, mentor engineers and work directly with product, design and commercial leads.",
+    "Now I consult through my own company, Origin Social, on frontend engineering, technical architecture and design systems. AI-enabled engineering is part of how I deliver: agentic workflows, reusable agent skills and repository-level standards. Architecture, accessibility and code quality stay my responsibility, and AI-written code gets the same review and tests as any other.",
   ],
   portraitSrc: "/images/about/portrait.jpg",
   portraitAlt: "Portrait of Davide Domenghini",
@@ -22,11 +22,11 @@ export const ABOUT_STRIP = {
   metaStrip: [
     {
       label: "Currently",
-      body: "Product Engineer at Origin Social. Senior FE at Liberty Blume. Founding Nannynow.",
+      body: "Consulting through Origin Social Ltd. Leading front end at Striver Football. Building LOVA on Shopify.",
     },
     {
       label: "Specialism",
-      body: "React, Next.js, TypeScript, SCSS, ecommerce, accessibility, design systems, WebGL.",
+      body: "React, Next.js, TypeScript, design systems, accessibility, ecommerce, AI-enabled engineering.",
     },
     {
       label: "Coaching",

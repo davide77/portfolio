@@ -54,16 +54,16 @@ export type WorkBentoTile = WorkBentoSource & {
 const WORK_BENTO_SOURCE: readonly WorkBentoSource[] = [
   {
     slug: "origin-social",
-    role: "Product Engineer · 2026 - now",
+    role: "Consultant · 2026 - now",
     title: "Origin Social",
-    body: "Idea to launch, across a portfolio.",
-    stack: "STRATEGY · NEXT · TS",
+    body: "My consultancy. Striver Football, LOVA.",
+    stack: "NEXT · TS · AI-ENABLED",
     image: "/images/projects/origin-social.svg",
-    imageAlt: "Origin Social studio logo mark on a dark cover",
+    imageAlt: "Origin Social logo mark on a dark cover",
   },
   {
     slug: "gafferboard",
-    role: "Founder · 2026 - now",
+    role: "Personal project · 2026 - now",
     title: "Gafferboard",
     body: "Matchday board for coaches. Live.",
     stack: "NEXT · REACT 19 · TS",
@@ -72,16 +72,16 @@ const WORK_BENTO_SOURCE: readonly WorkBentoSource[] = [
   },
   {
     slug: "liberty-blume",
-    role: "Senior FE lead · 2025 - now",
+    role: "Senior FE lead · 2025 - 26",
     title: "Liberty Blume",
-    body: "12-step regulated lending journey. Live.",
+    body: "12-step regulated lending journey.",
     stack: "REACT · TS · SCSS · GCP",
     image: "/images/projects/liberty-blume.png",
     imageAlt: "Liberty Blume regulated lending journey, confirm your package step",
   },
   {
     slug: "striver-football",
-    role: "Design + FE lead · 2026",
+    role: "Design + FE lead · 2026 - now",
     title: "Striver.Football",
     body: "Brand to shipped site.",
     stack: "NEXT · WP",
@@ -108,7 +108,7 @@ const WORK_BENTO_SOURCE: readonly WorkBentoSource[] = [
   },
   {
     slug: "cheam-sports-fc",
-    role: "Founder · 2024 - 26",
+    role: "Personal project · 2024 - 26",
     title: "Cheam Sports FC",
     body: "Full-stack solo build.",
     stack: "NEXT · DRIZZLE · STRIPE",
@@ -117,12 +117,12 @@ const WORK_BENTO_SOURCE: readonly WorkBentoSource[] = [
   },
   {
     slug: "nannynow",
-    role: "Currently building",
+    role: "Personal project",
     title: "Nannynow",
-    body: "Concept to MVP, solo.",
-    stack: "NEXT · TS",
+    body: "Nanny hours, pay and approvals.",
+    stack: "REACT · NODE · MYSQL",
     image: "/images/projects/nannynow-full.jpg",
-    imageAlt: "Nannynow childcare marketplace homepage",
+    imageAlt: "Nannynow childcare app homepage",
   },
 ];
 

@@ -5,17 +5,20 @@ export const SITE_URL = "https://www.domenghini.com";
 
 /** Stable last-modified dates for sitemap (ISO date strings). */
 export const SITEMAP_LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-05-15",
+  "/": "2026-12-11",
   "/work": "2026-05-10",
   "/about": "2026-04-20",
   "/lab": "2026-03-01",
   "/contact": "2026-05-01",
-  "/work/liberty-blume": "2026-04-15",
-  "/work/nannynow": "2026-03-20",
-  "/work/striver-football": "2026-02-10",
-  "/work/estee-lauder-emea": "2026-01-15",
-  "/work/cheam-sports-fc": "2025-11-01",
-  "/work/bristol-city-council": "2025-09-01",
+  "/work/origin-social": "2026-12-11",
+  "/work/gafferboard": "2026-12-11",
+  "/work/lova": "2026-12-11",
+  "/work/liberty-blume": "2026-12-11",
+  "/work/nannynow": "2026-12-11",
+  "/work/striver-football": "2026-12-11",
+  "/work/estee-lauder-emea": "2026-12-11",
+  "/work/cheam-sports-fc": "2026-12-11",
+  "/work/bristol-city-council": "2026-12-11",
 };
 
 export function siteUrl(path = ""): string {

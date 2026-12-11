@@ -1,8 +1,8 @@
 export const SITE = {
   name: "Davide Domenghini",
   monogram: "DD",
-  role: "Product Engineer",
-  founderLine: "Product Engineer, Origin Social",
+  role: "Senior Frontend & Product Engineer",
+  founderLine: "Senior Frontend & Product Engineer, Origin Social",
   location: "London, UK",
   /**
    * SERP + social snippet. Held to 150-160 characters: Google truncates the
@@ -11,10 +11,10 @@ export const SITE = {
    * `longDescription`, which only feeds JSON-LD (no length limit there).
    */
   oneLineDescription:
-    "Product engineer in London building digital products end to end. Twenty years across product, engineering and design. React, Next.js, TypeScript, Shopify.",
-  /** Person schema `description`. Longer on purpose: names the studio so search and AI engines can pin the entity. */
+    "Senior frontend and product engineer in London. 20+ years for Sky, Estée Lauder and Liberty Global. React, Next.js, TypeScript, AI-enabled engineering.",
+  /** Person schema `description`. Longer on purpose: names the consultancy so search and AI engines can pin the entity. */
   longDescription:
-    "Product engineer building digital products from idea to launch. Twenty years leading product, engineering and design end to end, now through my own studio, Origin Social. React, Next.js, TypeScript, Shopify.",
+    "Senior frontend and product engineer with 20+ years of commercial delivery for Sky, Estée Lauder, Liberty Global, Bristol City Council, EE and A+E Networks. Now consulting through Origin Social Ltd, providing frontend engineering, technical architecture, design systems and AI-enabled engineering. React, Next.js, TypeScript.",
   email: "davide@domenghini.com",
   emailDisplay: "davide@domenghini.com",
   phoneDisplay: "07752 829119",
@@ -31,6 +31,9 @@ export const SITE_EXPERTISE = [
   "React",
   "Next.js",
   "TypeScript",
+  "Node.js",
+  "AI-enabled engineering and agentic workflows",
+  "Model Context Protocol (MCP)",
   "User experience design",
   "Web accessibility (WCAG 2.1 AA)",
   "Web performance and Core Web Vitals",

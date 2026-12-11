@@ -1,54 +1,77 @@
 # Davide Domenghini
 
-> Senior front-end engineer and founder based in London, UK. Twenty years
-> (since 2006) shipping the front end of products people use. Specialises in
-> React, Next.js, and TypeScript, with depth in accessibility, design systems,
-> and WebGL. Available for senior individual-contributor and lead front-end
-> roles, contract or permanent, in London or remote, from discovery to deploy.
+> Senior frontend and product engineer based in London, UK. 20+ years (since
+> 2006) of commercial delivery for Sky, Estee Lauder, Liberty Global, Bristol
+> City Council, EE and A+E Networks. React, Next.js and TypeScript, with depth
+> in design systems, accessibility and AI-enabled engineering. Consults through
+> his own company, Origin Social Ltd, and is open to senior individual-
+> contributor and lead frontend roles, contract or permanent, London or remote.
 
 ## About
 
-Davide Domenghini is a senior front-end engineer and founder with twenty-plus
-years building scalable, high-performance web applications. He has shipped work
-for Sky, Estee Lauder, Liberty Global, Bristol City Council, EE, and A+E
-Networks, across enterprise lending, luxury retail, public sector, and consumer
-products. He architects multi-step regulated platforms and prototypes
-experimental WebGL interfaces, leads front-end on enterprise revenue platforms,
-mentors junior engineers, and is currently building Nannynow.co.uk end to end.
+Davide Domenghini architects and ships enterprise-scale React and TypeScript
+platforms, from multi-market luxury ecommerce to regulated lending journeys. He
+sets frontend standards that teams adopt, mentors engineers and works directly
+with product, design and commercial leads. Since March 2026 he has consulted
+through Origin Social Ltd, providing frontend engineering, technical
+architecture and design systems to commercial clients.
+
+AI-enabled engineering is part of how he delivers: Claude Code as the primary
+engineering agent, Gemini connected over MCP for large-context analysis and a
+second opinion, reusable agent skills, and repository-level agent instructions
+(CLAUDE.md or AGENTS.md) in every active project. Agent output passes the same
+review, strict typing, automated tests and CI as any other code.
 
 ## Specialisms
 
-- Front-end architecture: Next.js, React, TypeScript, SCSS
-- Accessibility: axe, NVDA, VoiceOver, Lighthouse
-- Performance: Lighthouse, WebPageTest, Core Web Vitals
-- Design systems: Figma, Style Dictionary, SCSS
-- WebGL and motion: Three.js, GLSL
-- End-to-end delivery: Vercel, GitHub Actions, Stripe
+- Frontend: React, Next.js (App Router), TypeScript, SCSS (BEM, 7-1), Framer
+  Motion, GSAP
+- Product and design: design systems and tokens, Figma, Storybook, WCAG 2.1 AA
+- Back end and integrations: Node.js, Express, MySQL, REST APIs, Stripe,
+  headless Shopify and WordPress
+- Quality and delivery: Playwright, Vitest, Cypress, Jest, GitHub Actions,
+  Docker, GCP, Vercel
+- AI and agentic engineering: Claude Code, Gemini, Cursor, GitHub Copilot, MCP
+  integrations and custom servers, agent skills, subagents
+- Creative technology: Three.js, WebGL, SVG, Remotion
 
 ## Selected work
 
-- Liberty Blume (Liberty Global), senior FE lead, 2025-now: 12-step regulated
-  lending journey, live. https://www.domenghini.com/work/liberty-blume
-- Estee Lauder EMEA, senior FE, 2022-25: front-end modernisation across brands
-  with FR and DE rollouts. https://www.domenghini.com/work/estee-lauder-emea
-- Bristol City Council, senior FE, 2021-22: GOV.UK-aligned design system serving
-  500k+ residents. https://www.domenghini.com/work/bristol-city-council
-- Striver.Football, design and FE lead, 2026: brand to a shipped Next.js site.
+- Origin Social Ltd, senior frontend and product engineering consultant,
+  03/2026-now. https://www.domenghini.com/work/origin-social
+- Striver Football, design and front-end lead (via Origin Social), ongoing:
+  brand guidelines to production on Next.js and headless WordPress.
   https://www.domenghini.com/work/striver-football
-- Cheam Sports FC, founder, 2024-now: solo full-stack build with payments.
+- LOVA, ecommerce engineering and design partner (via Origin Social),
+  pre-launch: brand identity, design system, headless Next.js on Shopify.
+  https://www.domenghini.com/work/lova
+- Liberty Blume (Liberty Global), senior front-end developer, 03/2025-07/2026:
+  12+ step regulated lending journey.
+  https://www.domenghini.com/work/liberty-blume
+- Estee Lauder Companies EMEA, senior front-end developer, 2022-25: frontend
+  modernisation across seven brands, blueprint for the global rollout.
+  https://www.domenghini.com/work/estee-lauder-emea
+- Bristol City Council, senior front-end developer, 2021-22: GOV.UK-aligned
+  design system serving 500k+ residents.
+  https://www.domenghini.com/work/bristol-city-council
+- Gafferboard, personal project, 2026-now: matchday app for grassroots coaches,
+  plus a custom Instagram MCP server. https://www.domenghini.com/work/gafferboard
+- Nannynow, personal project: multi-tenant childcare app, React, Node.js,
+  MySQL, Stripe. https://www.domenghini.com/work/nannynow
+- Cheam Sports FC, personal project, 2024-26: club platform for 100+ families.
   https://www.domenghini.com/work/cheam-sports-fc
-- Nannynow.co.uk, founder, currently building: concept to MVP, solo.
-  https://www.domenghini.com/work/nannynow
 
 ## Outcomes
 
 - 500k+ Bristol residents served by the bristol.gov.uk design system
-- 40% dev-time reduction across Squiz engagements
-- 12-step regulated lending journey shipped and live at Liberty Blume
+- 40% cut in development time across Squiz client builds
+- Frontend blueprint set at Estee Lauder became the standard for global rollout
+- 12+ step regulated lending journey shipped at Liberty Blume
 
 ## Links
 
 - Site: https://www.domenghini.com/
+- CV (PDF): https://www.domenghini.com/cv/davide-domenghini-cv.pdf
 - Work archive: https://www.domenghini.com/lab
 - LinkedIn: https://www.linkedin.com/in/davidedomenghini
 - GitHub: https://github.com/davide77
@@ -56,6 +79,6 @@ mentors junior engineers, and is currently building Nannynow.co.uk end to end.
 
 ## Contact
 
-Hiring a senior IC or lead front-end engineer, or want a technical partner from
+Hiring a senior IC or lead frontend engineer, or want a technical partner from
 discovery to deploy? Email davide@domenghini.com. Replies within 48 hours.
 London, GMT.

@@ -2,7 +2,7 @@
 
 export const PLAUSIBLE_DOMAIN = "domenghini.com";
 
-export const CV_PDF_PATH = "/cv/davide-domenghini-cv.docx";
+export const CV_PDF_PATH = "/cv/davide-domenghini-cv.pdf";
 
 export const CONTACT_RATE_LIMIT = {
   windowMs: 60_000,

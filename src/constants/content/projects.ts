@@ -49,53 +49,53 @@ export const CASE_STUDIES = [
     slug: "origin-social",
     client: "Origin Social",
     title: "Origin Social",
-    tagline: "Product engineering for founders, idea to launch.",
-    outcome: "Product strategy, architecture and delivery across a portfolio of digital products.",
-    period: "2026 - present",
-    role: "Product Engineer",
+    tagline: "Independent frontend and product engineering consultancy.",
+    outcome: "Frontend engineering, technical architecture and design systems for commercial clients.",
+    period: "03/2026 - present",
+    role: "Senior Frontend & Product Engineering Consultant",
     industry: "studio",
     order: 0,
     imageSrc: "/images/projects/origin-social.svg",
-    imageAlt: "Origin Social product studio",
-    tags: ["Product strategy", "Next.js", "TypeScript", "Ecommerce", "AI-native"],
+    imageAlt: "Origin Social logo mark",
+    tags: ["Next.js", "TypeScript", "Design systems", "Ecommerce", "AI-enabled engineering"],
     summary:
-      "A venture and product studio helping founders turn ambitious ideas into scalable digital businesses. I lead product strategy, technical architecture, UX, frontend engineering, ecommerce and AI-assisted delivery.",
+      "Origin Social Ltd is my independent technology consultancy, based in London. It provides frontend engineering, AI-enabled engineering, technical architecture, design systems and digital product development to commercial clients.",
     brief:
-      "Founders need one senior partner who can take an idea through positioning, product strategy, engineering, ecommerce and launch. Origin Social works as an extension of the founding team, building products people love and businesses built to grow.",
+      "Clients need one senior engineer who can take a product from brand guidelines to production: design system, architecture, integrations, testing and deployment, held to the same standard throughout.",
     workPoints: [
       {
-        title: "Idea to launch",
-        body: "I work directly with founders and leadership teams to shape products from concept through discovery, design, engineering and launch.",
+        title: "Brand to production",
+        body: "I work directly with founders and leadership teams, from design system and Next.js architecture through content pipelines, email and deployment.",
       },
       {
         title: "Full-spectrum ownership",
-        body: "Product strategy, technical architecture, UX, frontend engineering, ecommerce and AI-assisted delivery, all held by one senior owner.",
+        body: "Technical architecture, design systems, frontend engineering, ecommerce and testing, all held by one senior owner.",
       },
       {
-        title: "AI as a force multiplier",
-        body: "AI embedded across the delivery loop so a senior engineer moves at startup speed, with the final calls kept in the loop.",
+        title: "AI-enabled engineering",
+        body: "Claude Code as the primary engineering agent, Gemini over MCP for large-context analysis and a second opinion, reusable agent skills and repository-level instructions. Agent output passes the same review, typing, tests and CI as any other code.",
       },
     ],
     highlights: [
-      "Product strategy, architecture and design direction across a portfolio of products.",
-      "One senior owner spanning discovery, design, engineering and launch.",
-      "Brand-as-code and AI-native delivery as the standard, not the exception.",
+      "Striver Football taken from brand guidelines to a live Next.js site.",
+      "LOVA: brand identity, design system and a headless Shopify storefront, pre-launch.",
+      "Agent instructions and shared skills in every repository, so standards stay consistent.",
     ],
     sections: [
       {
         heading: "How it works",
-        body: "Every engagement is different, but the objective is always the same: create products people love using and businesses built to grow. One week is architecting a regulated lending platform, the next is designing a brand system, then building a Shopify storefront ready for launch. The through-line is senior judgement applied end to end, not handed off between silos.",
+        body: "Every engagement is different, but the standard is the same. One week is a brand system, the next a headless storefront or an editorial pipeline. A shared Next.js starter kit gives every new project the same agent instructions and skills from day one, so architecture, accessibility and code quality do not depend on who is typing.",
       },
       {
         heading: "Recent engagements",
-        body: "Nannynow.co.uk (founder and product lead), LOVA (technical director on a Shopify DTC wellness brand), and Striver.Football (design and frontend lead). Each is a different problem space held to the same bar: shipped product, not tickets.",
+        body: "Striver Football (design and front-end lead, ongoing): a live consumer brand in youth football, with a design system, Next.js architecture, headless WordPress editorial pipeline, video, transactional email and Vercel deployment. LOVA (ecommerce engineering and design partner): a premium lifestyle and wellness brand, pre-launch, where Origin Social is the white-label partner on brand identity, design system and a headless Next.js storefront on Shopify.",
       },
     ],
     artefacts: [
       {
         src: "/images/projects/origin-social.svg",
-        alt: "Origin Social studio",
-        caption: "Product studio spanning strategy, design, engineering and launch.",
+        alt: "Origin Social logo mark",
+        caption: "Frontend engineering, technical architecture and design systems.",
       },
     ],
     featured: true,
@@ -107,12 +107,12 @@ export const CASE_STUDIES = [
     tagline: "A matchday board for grassroots football coaches.",
     outcome: "Live at gafferboard.com: pick, run and report a match from one phone screen.",
     period: "2026 - present",
-    role: "Founder, product and engineering",
+    role: "Personal project, product and engineering",
     industry: "founder",
     order: 1,
     imageSrc: "/images/projects/gafferboard/cover.jpg",
     imageAlt: "Gafferboard cover card reading Pick the team on the touchline",
-    tags: ["Next.js", "React 19", "TypeScript", "SCSS tokens", "Storybook"],
+    tags: ["Next.js", "React 19", "TypeScript", "SCSS tokens", "Storybook", "MCP"],
     summary:
       "My own product. The squad, who is called up, the shape, the bench and every substitution on one screen that works on a phone. No account and no backend: the board lives in the browser.",
     brief:
@@ -135,6 +135,7 @@ export const CASE_STUDIES = [
       "Designed, built, branded and launched solo, from first commit to live product.",
       "Privacy by architecture: no account, no backend, squads shared in a link that never touches a server.",
       "Every component story runs as a browser test with axe, so an accessibility regression fails CI.",
+      "A custom MCP server in Node.js on the Instagram Graph API (11 tools) for insights and publishing, with read-only tools kept apart and every post needing my approval.",
     ],
     sections: [
       {
@@ -143,7 +144,7 @@ export const CASE_STUDIES = [
       },
       {
         heading: "Stack and architecture",
-        body: "Next.js 16 App Router and React 19, TypeScript strict. The board logic is a pure reducer with its own unit tests, kept apart from the UI. Styling is a token-driven Sass layer with generated utility classes, no component library. Storybook 10 renders the real components, and every story runs in Chromium with axe through Vitest. Lint, typecheck, tests and both builds run in CI on every push.",
+        body: "Next.js 16 App Router and React 19, TypeScript strict. The board logic is a pure reducer with its own unit tests, kept apart from the UI. Styling is a token-driven Sass layer with generated utility classes, no component library. Storybook 10 renders the real components, and every story runs in Chromium with axe through Vitest, with Playwright covering the journeys end to end. Lint, typecheck, tests and both builds run in CI on every push.",
       },
       {
         heading: "Brand and launch",
@@ -168,23 +169,23 @@ export const CASE_STUDIES = [
     slug: "lova",
     client: "LOVA",
     title: "LOVA",
-    tagline: "DTC women's wellness brand on Shopify.",
-    outcome: "Storefront architecture, design-token system and launch-ready performance strategy.",
+    tagline: "Premium lifestyle and wellness brand on headless Shopify.",
+    outcome: "Brand identity, design system and a headless Next.js storefront, pre-launch.",
     period: "2026 - present",
-    role: "Technical director and front-end lead",
+    role: "Ecommerce engineering and design partner",
     industry: "commerce",
     order: 8,
     imageSrc: "/images/projects/lova.svg",
-    imageAlt: "LOVA direct-to-consumer wellness storefront",
-    tags: ["Shopify", "React", "TypeScript", "SCSS", "Ecommerce"],
+    imageAlt: "LOVA wellness storefront",
+    tags: ["Shopify", "Next.js", "TypeScript", "SCSS", "WebGL"],
     summary:
-      "Led technical direction and frontend delivery for a new direct-to-consumer women's wellness brand launching on Shopify: ecommerce architecture, customer journeys, design system, performance strategy and launch readiness.",
+      "Through Origin Social, the white-label partner creating LOVA's premium ecommerce experience: brand identity, design system and a headless Next.js storefront on Shopify, with WebGL and motion detail.",
     brief:
-      "A new DTC wellness brand needed to launch on Shopify with a storefront that ships consistent, on-brand surfaces at speed, with performance and conversion built in from the start.",
+      "A premium lifestyle and wellness brand needed to launch with a storefront that feels as considered as the product, ships consistent, on-brand surfaces at speed, and has performance and conversion built in from the start.",
     workPoints: [
       {
-        title: "Storefront architecture",
-        body: "Defined the Shopify storefront architecture and a component and design-token system so the brand ships consistent, on-brand surfaces at speed.",
+        title: "Headless storefront",
+        body: "A headless Next.js storefront on Shopify, with a component and design-token system so the brand ships consistent, on-brand surfaces at speed.",
       },
       {
         title: "Conversion-focused UX",
@@ -192,8 +193,8 @@ export const CASE_STUDIES = [
       },
     ],
     highlights: [
-      "Shopify DTC storefront with a codified design-token system.",
-      "Performance and conversion strategy aligned to commercial outcomes.",
+      "Brand identity and design system built alongside the storefront.",
+      "Headless Next.js on Shopify, with WebGL and motion detail.",
     ],
     sections: [
       {
@@ -205,7 +206,7 @@ export const CASE_STUDIES = [
       {
         src: "/images/projects/lova.svg",
         alt: "LOVA storefront",
-        caption: "Shopify DTC storefront with a tokenised design system.",
+        caption: "Headless Shopify storefront with a tokenised design system.",
       },
     ],
     featured: false,
@@ -216,7 +217,7 @@ export const CASE_STUDIES = [
     title: "Liberty Blume",
     tagline: "Multi-step lending platform for Liberty Global.",
     outcome: "Supported multi-million-euro revenue across a regulated lending journey.",
-    period: "03/2025 - present",
+    period: "03/2025 - 07/2026",
     role: "Senior front-end engineer",
     industry: "fintech",
     order: 2,
@@ -226,7 +227,7 @@ export const CASE_STUDIES = [
     summary:
       "A 12+ step financial lending journey with digital signatures, scalable SCSS architecture, and a GCP/Docker delivery pipeline.",
     brief:
-      "I lead frontend architecture on a large-scale financial lending platform: package building, credit assessment, customer data capture and digital agreement completion. Every transition handles real money and real compliance.",
+      "I led frontend architecture and delivery on a large-scale financial lending platform, working with product, design and commercial teams: package building, credit assessment, customer data capture and digital agreement signing. Every transition handles real money and real compliance.",
     workPoints: [
       {
         title: "12+ step journey architecture",
@@ -256,8 +257,8 @@ export const CASE_STUDIES = [
         body: "React + Context API for shared state across steps so the journey can pause, branch and resume without prop drilling. SCSS 7-1 with BEM, generated utility classes from a token map, container queries on the form components so the steps work at every viewport. Build deploys via GCP and Docker on a trunk-based workflow with required reviews and type checks. No CSS-in-JS, no global state library; the journey is intentionally legible.",
       },
       {
-        heading: "Outcome and next steps",
-        body: "The platform is live in production, supporting multi-million-euro revenue with full WCAG 2.1 AA conformance. The team now extends the journey by composing existing tokens and components rather than authoring new SCSS. Next: lift the same architecture into Liberty Global's adjacent regulated products.",
+        heading: "Outcome",
+        body: "The platform went live in production, supporting multi-million-euro revenue. The team extends the journey by composing existing tokens and components rather than authoring new SCSS, and the SCSS architecture is the standard it adopted.",
       },
     ],
     artefacts: [
@@ -283,45 +284,45 @@ export const CASE_STUDIES = [
     slug: "nannynow",
     client: "Nannynow",
     title: "Nannynow.co.uk",
-    tagline: "Founder-led consumer product for trusted childcare.",
-    outcome: "End-to-end product from data model to deployment, mobile-first.",
+    tagline: "Multi-tenant app for families who employ a nanny.",
+    outcome: "Full-stack build: hours, expenses, approvals, holiday and pay statements.",
     period: "2026 - present",
-    role: "Founder and front-end lead",
+    role: "Personal project, full-stack",
     industry: "founder",
     order: 3,
     imageSrc: "/images/projects/nannynow.jpg",
     imageAlt: "Screenshot of the Nannynow website homepage",
-    tags: ["Next.js", "React", "TypeScript", "Product"],
+    tags: ["React", "TypeScript", "Node.js", "MySQL", "Stripe"],
     summary:
-      "Founder build: product direction, UX, API integration, and full front-end delivery from data model to deployment.",
+      "A multi-tenant childcare app for families who employ a nanny: hours, expenses, approvals, holiday and pay statements in one place. Built solo, full stack.",
     brief:
-      "Families need a calm, trustworthy way to find childcare. Nannynow reduces cognitive load and surfaces verification clearly on mid-range phones.",
+      "Families who employ a nanny end up running payroll admin on spreadsheets and messages. Nannynow gives the family and the nanny one shared record of hours, expenses and pay, with approvals on both sides.",
     workPoints: [
       {
         title: "Full vertical ownership",
-        body: "Data model, API contracts, frontend, and deployment owned in one coherent stack.",
+        body: "React and TypeScript on the front, Node.js, Express and MySQL behind it. Data model, API, frontend and deployment owned in one coherent stack.",
       },
       {
-        title: "Rapid iteration",
-        body: "Short feedback loops from prototype to production, with accessibility and performance treated as gates, not afterthoughts.",
+        title: "Access and billing",
+        body: "Role-based access per household, so each family and nanny sees only their own records, and Stripe billing for subscriptions.",
       },
     ],
     highlights: [
-      "Next.js and TypeScript product architecture.",
-      "Tight iteration cycles from first wireframe to live deployment.",
-      "Mobile-first journeys with verification at the centre.",
+      "Multi-tenant data model with role-based access per household.",
+      "Hours, expenses, approvals, holiday and pay statements.",
+      "Stripe billing.",
     ],
     sections: [
       {
         heading: "Problem space",
-        body: "Finding childcare is high stress and high trust. The interface has to reduce cognitive load and stay fast on mid-range phones.",
+        body: "Employing a nanny makes a family an employer, with hours to log, expenses to agree and pay to get right. The app has to make that admin calm and clear for both sides, on a phone.",
       },
     ],
     artefacts: [
       {
         src: "/images/projects/nannynow.jpg",
         alt: "Nannynow homepage",
-        caption: "Consumer homepage with calm hierarchy.",
+        caption: "Nannynow homepage.",
       },
     ],
     featured: true,
@@ -330,17 +331,17 @@ export const CASE_STUDIES = [
     slug: "striver-football",
     client: "Striver.Football",
     title: "Striver.Football",
-    tagline: "Brand-as-code site with codified design system.",
-    outcome: "Live brand site with tokens, motion, and headless editorial workflow.",
+    tagline: "Live consumer brand in youth football, brand guidelines to production.",
+    outcome: "Live brand site with a design system, headless editorial pipeline, video and transactional email.",
     period: "2026 - present",
     role: "Design and front-end lead",
     industry: "sports",
     order: 4,
     imageSrc: "/images/projects/striver-football.jpg",
     imageAlt: "Screenshot of the Striver.Football marketing site",
-    tags: ["Next.js", "SCSS tokens", "WordPress", "Motion"],
+    tags: ["Next.js", "SCSS tokens", "WordPress", "Vercel"],
     summary:
-      "Translated brand strategy into tokens, typography, motion, and a shipped Next.js App Router site the team can extend.",
+      "Through Origin Social. Took Striver from brand guidelines to production: design system, Next.js architecture, a headless WordPress editorial pipeline, video, transactional email and Vercel deployment.",
     brief:
       "Striver needed a site that matched an existing brand strategy without drift between design files and production CSS.",
     workPoints: [
@@ -377,22 +378,22 @@ export const CASE_STUDIES = [
     client: "Estée Lauder Companies",
     title: "EMEA frontend modernisation",
     tagline: "Luxury retail frontend across seven brands.",
-    outcome: "40% reduction in dev time on pilot markets; blueprint for global rollout.",
+    outcome: "Frontend blueprint that became the standard for the global rollout.",
     period: "05/2022 - 02/2025",
     role: "Senior front-end engineer, EMEA",
     industry: "luxury",
     order: 5,
     imageSrc: "/images/projects/estee-lauder-emea/estee-lauder-uk.jpg",
     imageAlt: "Estée Lauder UK ecommerce homepage",
-    tags: ["React", "Luxury retail", "i18n", "Design systems"],
+    tags: ["React", "JavaScript", "Drupal", "SCSS", "Luxury retail"],
     summary:
-      "Led frontend modernisation across Clinique, MAC, Tom Ford Beauty, Jo Malone London, La Mer, Origins, and Bobbi Brown for French and German pilot markets.",
+      "Led frontend modernisation for the EMEA team across Clinique, MAC, Bobbi Brown, Tom Ford Beauty, Jo Malone London, La Mer and Origins, on ecommerce platforms generating multi-million-euro revenue across Europe.",
     brief:
       "Seven luxury brands needed a shared technical approach without losing distinct brand expression in the UI.",
     workPoints: [
       {
         title: "Proof of concept",
-        body: "French and German market modernisation validated patterns before wider rollout.",
+        body: "The French and German markets moved first, the proof of concept for enterprise-wide adoption.",
       },
       {
         title: "Shared patterns",
@@ -401,7 +402,7 @@ export const CASE_STUDIES = [
     ],
     highlights: [
       "Seven luxury brands under one EMEA frontend strategy.",
-      "Pilot markets proved 40% dev time reduction on repeatable patterns.",
+      "Improved storefront performance, balancing brand consistency with regional needs.",
     ],
     sections: [
       {
@@ -460,14 +461,14 @@ export const CASE_STUDIES = [
     tagline: "Production platform for 100+ families.",
     outcome: "Single config file makes the codebase forkable for other grassroots clubs.",
     period: "2024 - 2026",
-    role: "Founder engineer",
+    role: "Personal project, full-stack",
     industry: "sports",
     order: 6,
     imageSrc: "/images/projects/cheam-sports-fc.jpg",
     imageAlt: "Screenshot of the Cheam Sports FC club website",
     tags: ["Next.js", "Stripe", "Drizzle", "PWA"],
     summary:
-      "Solo full-stack build: portal, payments, admin, procedural social graphics, and defensive data ingestion.",
+      "A club platform replacing manual admin for 100+ families. Solo full-stack build in Next.js, React and TypeScript: authentication, role-based access, Stripe payments, a member portal and automated workflows.",
     brief:
       "Grassroots clubs need software that respects volunteer time and survives real payment edge cases.",
     workPoints: [
@@ -513,7 +514,7 @@ export const CASE_STUDIES = [
     imageAlt: "Bristol City Council website homepage",
     tags: ["React", "Docusaurus", "GOV.UK", "Accessibility"],
     summary:
-      "Modern design system in React + Docusaurus, GOV.UK Design System aligned, mentoring two frontend associates.",
+      "Led the rebuild of bristol.gov.uk with a new design system in React and Docusaurus, to GOV.UK and GDS standards. Still live, serving 500,000+ residents.",
     brief:
       "Council digital services needed accessible, consistent components engineers and content designers could trust.",
     workPoints: [
@@ -523,7 +524,7 @@ export const CASE_STUDIES = [
       },
       {
         title: "Mentorship",
-        body: "Mentored two frontend associates on React patterns and review discipline.",
+        body: "Mentored two frontend associates on design systems, accessibility and public-sector practice. Component libraries and documentation standards were adopted across several council departments.",
       },
     ],
     highlights: [

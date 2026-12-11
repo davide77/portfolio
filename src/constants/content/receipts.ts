@@ -25,7 +25,7 @@ export const RECEIPTS = [
       "Led front-end on a 12-step regulated consumer-lending journey at Liberty Global. React with context-based state, financial validation, digital agreement, secure compliance flows. Established team DevOps standards.",
     avatarInitials: "LB",
     name: "Liberty Blume",
-    role: "Regulated finance · 2025-now · in production",
+    role: "Regulated finance · 2025-26 · shipped to production",
   },
   {
     tag: "Proof · Estée Lauder EMEA",

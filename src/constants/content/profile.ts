@@ -1,8 +1,8 @@
 export const PROFILE = {
-  eyebrow: "01 · Product Engineer · Origin Social",
+  eyebrow: "01 · Senior Frontend & Product Engineer · Origin Social",
   headline: "Twenty years turning hard briefs into products people use.",
   subhead:
-    "I lead product, engineering and design end to end, now through my own studio, Origin Social. Discovery to deploy, the whole path, answering to no one but the work.",
+    "I architect and ship React and TypeScript platforms end to end, now consulting through my own company, Origin Social. Discovery to deploy, the whole path, answering to no one but the work.",
   verticalStrip: "EST · 2006 · BASED IN LONDON",
   primaryCta: "Email Davide",
   secondaryCta: "See selected work",
@@ -54,8 +54,13 @@ export const POSITIONING = {
 export const CAPABILITIES = [
   {
     title: "Front-end architecture",
-    body: "Type-safe component systems with tokens, container-query layouts and a generated utility layer. The structure that lets a team ship without re-litigating every spacing decision.",
+    body: "Enterprise-scale React and TypeScript platforms, from multi-market luxury ecommerce to regulated lending journeys. Type-safe component systems, SCSS architecture teams adopt, and a performance budget held on every release.",
     stack: "NEXT.JS · REACT · TYPESCRIPT · SCSS",
+  },
+  {
+    title: "AI-enabled engineering",
+    body: "Claude Code as the primary engineering agent, Gemini over MCP for a second opinion, reusable agent skills and repository-level instructions. Agent output goes through the same review, typing, tests and CI as any other code.",
+    stack: "CLAUDE CODE · MCP · AGENT SKILLS",
   },
   {
     title: "Accessibility",
@@ -63,23 +68,18 @@ export const CAPABILITIES = [
     stack: "AXE · NVDA · VOICEOVER · LIGHTHOUSE",
   },
   {
-    title: "Performance",
-    body: "Lighthouse 90+ on production hero pages, mobile, throttled. Set a perf budget; measure on every PR; refuse the regression. Boring, repeatable, evidence-led.",
-    stack: "LIGHTHOUSE · WEBPAGETEST · CWV",
+    title: "Design systems",
+    body: "Tokens mirrored across brand book, Figma library, and SCSS. The same name in three places. Components documented in Storybook, from bristol.gov.uk to Gafferboard.",
+    stack: "FIGMA · STORYBOOK · SCSS",
   },
   {
-    title: "Design systems",
-    body: "Tokens mirrored across brand book, Figma library, and SCSS. The same name in three places. The library is a product, with versioning and a changelog.",
-    stack: "FIGMA · STYLE-DICTIONARY · SCSS",
+    title: "Ecommerce and full-stack delivery",
+    body: "Headless Shopify and WordPress, Node.js and Express APIs, Stripe payments and webhooks, role-based access. Comfortable owning the API contract, the build pipeline, and the conversion metrics that prove the thing worked.",
+    stack: "SHOPIFY · NODE · STRIPE · VERCEL",
   },
   {
     title: "WebGL and motion",
-    body: "GLSL shaders for the celestial DD orbs on the home hero. Sharp, defined, high-contrast. Render loop paused on visibility change. No bloom, no blur.",
-    stack: "THREE.JS · GLSL · IO",
-  },
-  {
-    title: "Ecommerce and delivery",
-    body: "Shopify DTC storefronts and end-to-end product, from technical discovery to live deploy. Comfortable owning the API contract, the build pipeline, and the conversion metrics that prove the thing worked.",
-    stack: "SHOPIFY · VERCEL · STRIPE",
+    body: "GLSL shaders for the glass DD on the home hero, Framer Motion and GSAP for interface motion. Render loop paused on visibility change, reduced motion respected.",
+    stack: "THREE.JS · GLSL · GSAP",
   },
 ] as const;

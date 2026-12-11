@@ -19,7 +19,7 @@ export const STATS_STATEMENT: readonly StatsStatementSegment[] = [
   { text: "since 2006", strong: true },
   { text: " for " },
   { text: "more than 60 brands", strong: true },
-  { text: ", from Sky to grassroots clubs. Today the work runs through Origin Social, my own studio, and I still do " },
+  { text: ", from Sky to grassroots clubs. Today the work runs through Origin Social, my own consultancy, and I still do " },
   { text: "every part of it myself", strong: true },
   { text: "." },
 ];
