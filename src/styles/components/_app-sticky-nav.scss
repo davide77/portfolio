@@ -60,12 +60,6 @@
   justify-self: start;
 }
 
-.app-sticky-nav__numerals {
-  @include max(bp(md)) {
-    display: none;
-  }
-}
-
 .app-sticky-nav__right {
   // Pin to the last grid column. The centre meta is display:none below
   // bp(md) (and absent on pages with no centre meta), which leaves only

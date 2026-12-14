@@ -2,7 +2,7 @@ import { cx } from "@/components/cx";
 
 type MarqueeProps = {
   items: readonly string[];
-  /** Divider glyph rendered between items in its own accent-coloured span. */
+  /** Optional divider glyph between items. Default is none: the gap alone separates the names. */
   separator?: string;
   className?: string;
   ariaLabel?: string;
@@ -11,14 +11,13 @@ type MarqueeProps = {
 /** Accessible auto-scroll band. Pauses on hover and focus-within. */
 export function Marquee({
   items,
-  separator = "·",
+  separator = "",
   className,
   ariaLabel = "Scrolling list",
 }: MarqueeProps) {
   // Each item is followed by its own separator span - including the last -
   // so the seam between the two copies (and the -50% loop wrap point)
-  // always shows the divider, never running two names together. The dot
-  // lives in its own span so it can be coloured apart from the names.
+  // always keeps the same gap, never running two names together.
   const unit = (
     <>
       {items.map((item, i) => (

@@ -1,5 +1,5 @@
 export const ABOUT_PAGE = {
-  eyebrow: "05 · Who you'd be hiring",
+  eyebrow: "Who you'd be hiring",
   cvLabel: "Download CV (PDF)",
   principlesLabel: "Why you'd hire me",
   headline: "Senior frontend and product engineer. Twenty years turning ideas into products people use.",

@@ -46,15 +46,6 @@
   // overflow:hidden on the wrapper is enough; tiles stay square here.
 }
 
-.capabilities-section__num {
-  margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xxs); // 11px
-  font-weight: font-weight(regular);
-  line-height: line-height(normal);
-  color: color(stone);
-}
-
 .capabilities-section__title {
   margin: 0;
   font-family: $font-family-body;

@@ -22,7 +22,6 @@ export function BrandsMarquee() {
       </div>
       <Marquee
         items={TRUSTED_BY_CLIENTS}
-        separator="·"
         ariaLabel={BRANDS_MARQUEE.ariaLabel}
       />
     </section>

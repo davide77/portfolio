@@ -26,7 +26,6 @@ export function ClosingCtaSection() {
         <MotionReveal className="closing-cta-section__cta-row" lift={18}>
           <MagneticButton href={`mailto:${SITE.email}`} variant="secondaryInk">
             <span>{PROFILE.primaryCta}</span>
-            <span aria-hidden className="button__glyph">↗</span>
           </MagneticButton>
           <p className="closing-cta-section__meta">{HOME_CLOSER.meta}</p>
         </MotionReveal>

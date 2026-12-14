@@ -7,7 +7,7 @@ import { ROUTES } from "@/constants/routes";
  */
 
 export const LAB_HERO_COPY = {
-  eyebrow: "09 · Lab · long-form archive",
+  eyebrow: "Lab",
   /**
    * Headline rendered as a single line in JSX, with `headlineEmphasis`
    * wrapped in <em> + --orb-glow green. Mirrors Figma single-line layout.
@@ -15,24 +15,24 @@ export const LAB_HERO_COPY = {
   headlineBefore: "Twenty years",
   headlineEmphasis: "of receipts.",
   headlineAfter: " And a place to keep experimenting.",
-  subhead: "SAP · SKY · MEDIA · AUTOMOTIVE · CHARITY · AGENCY · CREATIVE CODING",
-  verticalEdge: "EST · 2006 · CREATIVE CODING + GRASSROOTS",
+  subhead: "SAP, SKY, MEDIA, AUTOMOTIVE, CHARITY, AGENCY, CREATIVE CODING",
+  verticalEdge: "CREATIVE CODING AND GRASSROOTS, SINCE 2006",
 } as const;
 
 export const LAB_ARCHIVE_SECTION = {
-  eyebrow: "10 · Long-form archive",
+  eyebrow: "Long-form archive",
   headline: "Forty receipts. Grouped by era, not lost to time.",
 } as const;
 
 export const LAB_MENTIONED_SECTION = {
-  eyebrow: "11 · Mentioned, no screen kept",
+  eyebrow: "Mentioned, no screen kept",
   headline: "Honest provenance: shipped, no surviving capture.",
   intro:
     "Each line was a real engagement. The file was lost to a hard drive migration, a long-since-shuttered server, or a brief that never let me keep a copy.",
 } as const;
 
 export const LAB_CREATIVE_CODING_SECTION = {
-  eyebrow: "12 · Creative coding experiments",
+  eyebrow: "Creative coding experiments",
   headline: "The actual lab.",
   intro:
     "Prototypes that proved a pattern before it landed in production. Each one ships with the same lifecycle the home hero uses: paused off-screen, gated under reduced motion, no bloom.",
@@ -40,21 +40,21 @@ export const LAB_CREATIVE_CODING_SECTION = {
 
 export const CREATIVE_CODING_CARDS = [
   {
-    tag: "WebGL · DD orb",
+    tag: "WebGL DD orb",
     head: "Two extruded D-shapes, custom GLSL shader.",
     body:
       "Sharp band transitions, no bloom, no chromatic dressing. The exact orb the home hero uses, lifted straight from this experiment.",
     href: `${ROUTES.lab}/monopo`,
   },
   {
-    tag: "Procedural · banner generator",
+    tag: "Procedural banner generator",
     head: "Deterministic PRNG-driven SVG art.",
     body:
       "OpenType.js glyph rendering, sharp rasterised to 1080x1350. Generates Cheam Sports FC fixture banners from a single line of metadata.",
     href: `${ROUTES.lab}/disc-lens`,
   },
   {
-    tag: "Motion · parallax drift",
+    tag: "Parallax drift",
     head: "Low-frequency wobble + parallax lerp.",
     body:
       "The trick that makes the orbs read as celestial bodies, not letters. Same dials as the home hero; here you can pull the values.",

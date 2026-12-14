@@ -120,7 +120,7 @@ export const CASE_STUDIES = [
     workPoints: [
       {
         title: "Pick, match, full time",
-        body: "Three steps that follow a real Saturday. Tick who is in, drop them into a formation, send the call-up. Start the clock and every substitution is logged with its minute. At full time the result and minutes played are ready to send.",
+        body: "Three steps that follow a typical Saturday. Tick who is in, drop them into a formation, send the call-up. Start the clock and every substitution is logged with its minute. At full time the result and minutes played are ready to send.",
       },
       {
         title: "No account, no server",
@@ -227,7 +227,7 @@ export const CASE_STUDIES = [
     summary:
       "A 12+ step financial lending journey with digital signatures, scalable SCSS architecture, and a GCP/Docker delivery pipeline.",
     brief:
-      "I led frontend architecture and delivery on a large-scale financial lending platform, working with product, design and commercial teams: package building, credit assessment, customer data capture and digital agreement signing. Every transition handles real money and real compliance.",
+      "I led frontend architecture and delivery on a large-scale financial lending platform, working with product, design and commercial teams: package building, credit assessment, customer data capture and digital agreement signing. Every step moves money and has to pass compliance.",
     workPoints: [
       {
         title: "12+ step journey architecture",
@@ -470,7 +470,7 @@ export const CASE_STUDIES = [
     summary:
       "A club platform replacing manual admin for 100+ families. Solo full-stack build in Next.js, React and TypeScript: authentication, role-based access, Stripe payments, a member portal and automated workflows.",
     brief:
-      "Grassroots clubs need software that respects volunteer time and survives real payment edge cases.",
+      "Grassroots clubs need software that respects volunteer time and survives payment edge cases.",
     workPoints: [
       {
         title: "Payments reconciliation",

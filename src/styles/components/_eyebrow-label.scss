@@ -28,20 +28,12 @@
 }
 
 .eyebrow-label--ink {
-  .eyebrow-label__num {
-    color: color(orb-flare);
-  }
-
   .eyebrow-label__text {
     color: color-mix(in srgb, color(cream) 70%, transparent);
   }
 }
 
 .eyebrow-label--paper {
-  .eyebrow-label__num {
-    color: color(signal);
-  }
-
   .eyebrow-label__text {
     color: color(stone);
   }
@@ -49,18 +41,13 @@
 
 // /lab archive bands: full eyebrow in orb-glow (brand.md /lab carve-out).
 .eyebrow-label--orb-glow {
-  .eyebrow-label__num,
   .eyebrow-label__text {
     color: color(orb-glow);
   }
 }
 
-// Figma ⑤ Lab group heads: peach index + green label (e.g. 01 · SAP).
+// Figma ⑤ Lab group heads: green label (e.g. SAP).
 .eyebrow-label--lab-group {
-  .eyebrow-label__num {
-    color: color(orb-flare);
-  }
-
   .eyebrow-label__text {
     color: color(orb-glow);
   }

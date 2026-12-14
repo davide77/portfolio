@@ -7,8 +7,8 @@
 import { CV_PDF_PATH } from "@/constants/config";
 
 export const ABOUT_STRIP = {
-  eyebrow: "06 · About · the one-paragraph version",
-  headline: "Senior frontend and product engineer. Twenty years deep. My own consultancy now.",
+  eyebrow: "About",
+  headline: "Senior frontend and product engineer, now running my own consultancy.",
   paragraphs: [
     "Twenty-plus years of commercial delivery for Sky, Estée Lauder, Liberty Global, Bristol City Council, EE and A+E Networks. I architect and ship enterprise-scale React and TypeScript platforms, set frontend standards that teams adopt, mentor engineers and work directly with product, design and commercial leads.",
     "Now I consult through my own company, Origin Social, on frontend engineering, technical architecture and design systems. AI-enabled engineering is part of how I deliver: agentic workflows, reusable agent skills and repository-level standards. Architecture, accessibility and code quality stay my responsibility, and AI-written code gets the same review and tests as any other.",

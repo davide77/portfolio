@@ -36,9 +36,8 @@ export function MarketingHome() {
         <CapabilitiesSection />
       </div>
       <SectionDivider />
-      <div id="about">
-        <AboutStrip />
-      </div>
+      {/* AboutStrip renders its own id="about" anchor. */}
+      <AboutStrip />
       <SectionDivider />
       <div id="contact" className="footer-wash-zone">
         <ClosingCtaSection />

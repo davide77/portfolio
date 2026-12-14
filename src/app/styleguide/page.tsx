@@ -18,7 +18,7 @@ export default function StyleguidePage() {
       <div className="container-atmosphere has-py-8 is-flex is-flex-column has-gap-8">
         <h1 className="text-3xl">Styleguide</h1>
         <section className="is-flex is-flex-column has-gap-3">
-          <EyebrowLabel>01 - Component preview</EyebrowLabel>
+          <EyebrowLabel>Component preview</EyebrowLabel>
           <DisplayText as="h2">{PROFILE.headline}</DisplayText>
           <StatusPill label={PROFILE.availabilityLabel} tone="ink" />
           <MagneticButton href={`mailto:${SITE.email}`}>

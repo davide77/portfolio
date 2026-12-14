@@ -56,7 +56,7 @@ export function AboutPageContent() {
           {ABOUT_PAGE.tools.groups.map((group) => (
             <li key={group.label}>
               <h3 className="text-sm has-font-semibold uppercase is-paper">{group.label}</h3>
-              <p className="text-sm is-stone">{group.items.join(" · ")}</p>
+              <p className="text-sm is-stone">{group.items.join(", ")}</p>
             </li>
           ))}
         </ul>

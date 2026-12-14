@@ -41,11 +41,11 @@ export const ARCHIVE_SECTION = {
 
 /** Dark hero for the legacy /work archive route (now retired in favour of /lab). */
 export const WORK_ARCHIVE_HERO = {
-  eyebrow: "10 · Long-form archive",
+  eyebrow: "Long-form archive",
   headline: "Earlier shipped work, agency builds to brand campaigns.",
   intro:
     "Frames from twenty years of client work: enterprise SaaS, broadcast, automotive, retail, and agency builds. Not every property is still live, but the craft is visible in the pixels.",
-  edge: "ARCHIVE · 2006 ONWARD",
+  edge: "ARCHIVE, 2006 ONWARD",
   metaDescription:
     "An archive of earlier shipped work by Davide Domenghini: SAP enterprise campaigns, Sky broadcast, automotive, retail, and agency builds from 2006 onward.",
 } as const;
@@ -53,27 +53,27 @@ export const WORK_ARCHIVE_HERO = {
 export const ARCHIVE_GROUPS = [
   {
     id: "enterprise-sap",
-    eyebrow: "01 · SAP",
+    eyebrow: "SAP",
     title: "Enterprise marketing platforms",
   },
   {
     id: "sky-media",
-    eyebrow: "02 · Sky",
+    eyebrow: "Sky",
     title: "Broadcast and streaming",
   },
   {
     id: "automotive",
-    eyebrow: "03 · Automotive",
+    eyebrow: "Automotive",
     title: "Automotive campaign sites",
   },
   {
     id: "public-charity",
-    eyebrow: "04 · Public",
+    eyebrow: "Public",
     title: "Public sector and charity",
   },
   {
     id: "agency-other",
-    eyebrow: "05 · Agency",
+    eyebrow: "Agency",
     title: "Agency and retail builds",
   },
 ] as const satisfies readonly { id: ArchiveGroup; eyebrow: string; title: string }[];
@@ -106,8 +106,8 @@ export const ARCHIVE_TILES: readonly ArchiveTile[] = [
   tile(8, "SAP", "Cloud expedition kit", "SAP and AWS scroll-through microsite.", "enterprise-sap", "wide"),
   // tile 9 (ELC CK Beauty) removed - not in Figma archive.
   tile(10, "iCLP", "Customer devotion", "Loyalty and engagement agency site, 'we drive customer devotion'.", "agency-other", "default"),
-  tile(11, "Sky", "Sky Store · hero", "Film detail and new-releases rail for the Sky Store video-on-demand front end.", "sky-media", "wide"),
-  tile(12, "Sky", "Sky Store · grid", "Full A to Z film grid for the Sky Store browsing UI.", "sky-media", "wide"),
+  tile(11, "Sky", "Sky Store hero", "Film detail and new-releases rail for the Sky Store video-on-demand front end.", "sky-media", "wide"),
+  tile(12, "Sky", "Sky Store grid", "Full A to Z film grid for the Sky Store browsing UI.", "sky-media", "wide"),
   tile(13, "Sky Sports", "Sky Sports promo", "Responsive red news tile for Sky Sports.", "sky-media", "default"),
   tile(14, "Renault", "Renault ZE", "Renault ZE campaign panel.", "automotive", "default"),
   // tile 15 (cinematic TODO) removed - unidentified.
@@ -117,7 +117,7 @@ export const ARCHIVE_TILES: readonly ArchiveTile[] = [
   tile(19, "Sky Sports", "Sky Sports news tile", "Red news tile variant for Sky Sports.", "sky-media", "default"),
   // tile 20 (cinematic TODO variant) removed - unidentified.
   tile(21, "Toyota", "MyToyota dash", "MyToyota dashboard, environmental partnership panel.", "automotive", "default"),
-  tile(22, "A+E Networks", "HISTORY · ancient", "History Channel documentary promo tile for 'the best of the ancient world'.", "sky-media", "default"),
+  tile(22, "A+E Networks", "History Channel promo", "History Channel documentary promo tile for 'the best of the ancient world'.", "sky-media", "default"),
   // tile 23 (Parrot) removed - not in Figma archive.
   tile(24, "Boux Avenue", "Boux Avenue", "Boux Avenue lingerie campaign visual.", "agency-other", "default"),
   tile(25, "SAP Concur", "Concur globals", "Interactive night-earth map, 'explore our global case studies'.", "enterprise-sap", "wide"),
@@ -133,18 +133,18 @@ export const ARCHIVE_TILES: readonly ArchiveTile[] = [
  * visible even where the visual record is gone.
  */
 export const MENTIONED_NO_SCREEN = {
-  eyebrow: "11 · Mentioned, no screen kept",
+  eyebrow: "Mentioned, no screen kept",
   headline: "Honest provenance: shipped, no surviving capture.",
   intro:
     "Each line was a real engagement. The file was lost to a hard drive migration, a long-since-shuttered server, or a brief that never let me keep a copy.",
   items: [
-    "01 · HSBC · application UI · 2012-13 · Hogarth + Ogilvy",
-    "02 · EE · Apple product launch campaigns · 2017",
-    "03 · GSK + Philips · brand sites + Facebook apps · 2011-12",
-    "04 · Inmarsat · corporate site, microsites, emails · 2007-10",
-    "05 · Le Bon Marché · ecommerce listings · 2016 · Spring Studios",
-    "06 · Home Office · style guide rebuild in Angular · 2016",
-    "07 · News UK Driving.co.uk · brand build from scratch · 2013",
-    "08 · TUI Ski · Java front-end · 2006-07",
+    "HSBC, application UI, 2012-13, Hogarth + Ogilvy",
+    "EE, Apple product launch campaigns, 2017",
+    "GSK + Philips, brand sites + Facebook apps, 2011-12",
+    "Inmarsat, corporate site, microsites, emails, 2007-10",
+    "Le Bon Marché, ecommerce listings, 2016, Spring Studios",
+    "Home Office, style guide rebuild in Angular, 2016",
+    "News UK Driving.co.uk, brand build from scratch, 2013",
+    "TUI Ski, Java front-end, 2006-07",
   ],
 } as const;

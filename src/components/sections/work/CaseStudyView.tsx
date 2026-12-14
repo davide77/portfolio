@@ -33,7 +33,7 @@ export function CaseStudyView({ project, nextProject }: CaseStudyViewProps) {
           <p className="text-xl leading-relaxed is-stone">{project.tagline}</p>
           <p className="text-lg has-font-semibold is-forest">{project.outcome}</p>
           <p className="text-sm is-stone">
-            {project.role} · {project.period}
+            {project.role}, {project.period}
           </p>
           <ul
             className="is-flex is-flex-wrap has-gap-2"

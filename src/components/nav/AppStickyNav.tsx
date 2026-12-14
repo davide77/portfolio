@@ -4,7 +4,6 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cx } from "@/components/cx";
-import { SectionNumerals } from "@/components/ui/SectionNumerals";
 import { MobileNavMenu, type MenuOrigin } from "@/components/nav/MobileNavMenu";
 import { isLabRoute, isNavItemActive, useNavHash } from "@/components/nav/useNavHash";
 import { SiteBreadcrumb } from "@/components/nav/SiteBreadcrumb";
@@ -17,13 +16,11 @@ type NavSurface = "paper" | "ink";
 type AppStickyNavProps = {
   visible: boolean;
   surface?: NavSurface;
-  showSectionNumerals?: boolean;
 };
 
 export function AppStickyNav({
   visible,
   surface = "paper",
-  showSectionNumerals = false,
 }: AppStickyNavProps) {
   const { pathname, hash } = useNavHash();
   const navCenterMeta = resolveNavCenterMeta(pathname);
@@ -97,7 +94,6 @@ export function AppStickyNav({
       >
         <div className="app-sticky-nav__inner">
           <div className="app-sticky-nav__left is-flex is-flex-column has-gap-2">
-            {showSectionNumerals ? <SectionNumerals className="app-sticky-nav__numerals" /> : null}
             <SiteBreadcrumb pathname={pathname} surface={surface} />
           </div>
 

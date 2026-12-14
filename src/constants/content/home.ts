@@ -3,22 +3,22 @@ import { CONTACT_PAGE } from "./contact-page";
 
 export const HOME_SECTIONS = {
   work: {
-    eyebrow: "01 · Selected work",
+    eyebrow: "Selected work",
     title: "Selected work",
     cta: "Read the case studies",
   },
   caseStudies: {
-    eyebrow: "02 · Case studies",
+    eyebrow: "Case studies",
     title: "Case studies in depth",
     intro:
       "The full story behind the work above: the brief, what I did, and what it delivered.",
   },
   capabilities: {
-    eyebrow: "05 · Capabilities with receipts",
-    title: "Six things I do. Each one earns its line.",
+    eyebrow: "Capabilities",
+    title: "What I bring to a product team.",
   },
   closing: {
-    eyebrow: "07 · Closing",
+    eyebrow: "Contact",
   },
 } as const;
 

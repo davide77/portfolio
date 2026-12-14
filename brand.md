@@ -45,6 +45,7 @@ Direct sentences. Evidence over adjectives. British spelling. Name the stack, th
 5. **One core message at a time.** Headline plus one supporting line, not a paragraph in the hero.
 6. **Filler ban list:** revolutionise, game-changer, synergy, unleash, elevate, leverage, cutting-edge, robust, seamless, intuitive, empower, world-class.
 7. **Banned framings:** "It's not just X, it's Y", empty three-part lists, "In today's world...", "We're on a mission to...".
+8. **No section numbers or interpunct separators.** Eyebrows are plain labels ("Selected work", not "04 · Selected work"); no 01/07 section counter, no numbered tiles. Join lists and meta lines with commas or plain words, never `·`. Both read as AI-template styling. A genuine ordered list (steps in a case study) may still be numbered. Browser tab titles keep `·` as the title separator.
 
 ### Do say
 
@@ -176,3 +177,4 @@ Fallback:
 5. Superlatives without evidence.
 6. Generic CTAs ("Learn more", "Click here").
 7. Copy that could belong to any developer CV.
+8. Section numbers on eyebrows, tiles or nav, and `·` used as a separator in page copy.
