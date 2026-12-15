@@ -1,0 +1,526 @@
+@use '../abstracts' as *;
+
+// Selected work on the home page. Picture-in-picture scenes: the client's
+// colour fills the screen, the capture sits sharp on top, and photographic
+// captures return enlarged behind. No device frames (brand.md): the interface is the picture.
+//
+// Field colours arrive as --scene-field from constants/content/work-stages.ts.
+
+$scene-thumb-height: 45px;
+
+// Pinned, scroll-driven version. Everything else gets plain stacked scenes.
+@mixin scenes-pinned {
+  @media (min-width: #{bp(md)}) and (min-height: 600px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    @content;
+  }
+}
+
+.work-stages {
+  padding-block: spacer(11);
+}
+
+// Room for the 56px headline to settle on two lines.
+.work-stages .work-stages__head,
+.work-stages__head .section-title {
+  max-width: 820px;
+}
+
+.work-scenes {
+  position: relative;
+  margin-top: spacer(9);
+
+  @include min(bp(md)) {
+    margin-top: spacer(11);
+  }
+}
+
+.work-scene {
+  --scene-on: #{color(paper)};
+
+  position: relative;
+  overflow: clip;
+  background-color: var(--scene-field);
+  color: var(--scene-on);
+  transition: background-color 700ms $ease-editorial;
+
+  @include scenes-pinned {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+  }
+}
+
+.work-scene--light {
+  --scene-on: #{color(ink)};
+}
+
+.work-scenes__hold {
+  display: none;
+
+  @include scenes-pinned {
+    display: block;
+    height: calc(var(--scene-hold) * 100svh);
+  }
+}
+
+// Wipe: the scene rises with the page while its contents hold still against
+// the screen, so the edge uncovers them instead of carrying them in.
+.work-scene__stage {
+  position: relative;
+  display: grid;
+  gap: spacer(5);
+  padding: spacer(9) spacer(3);
+  // Its transform isolates it, so the backdrop needs the field in here to
+  // blend with.
+  isolation: isolate;
+  background-color: var(--scene-field);
+  transition: background-color 700ms $ease-editorial;
+
+  @include min(bp(md)) {
+    grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
+    grid-template-rows: 1fr auto;
+    gap: spacer(5) spacer(8);
+    padding: spacer(9) clamp(#{spacer(5)}, 4vw, #{spacer(9)}) spacer(5);
+  }
+
+  @include scenes-pinned {
+    height: 100%;
+    transform: translateY(calc((1 - var(--scene-enter)) * -100%));
+  }
+}
+
+// Photography only. Faded out behind the copy and the bottom row, so type
+// always sits on near-solid field.
+.work-scene__backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mix-blend-mode: soft-light;
+  opacity: 0.85;
+  mask-image:
+    linear-gradient(to right, transparent 12%, #000 42%),
+    linear-gradient(to top, transparent 4%, #000 30%);
+  mask-composite: intersect;
+}
+
+.work-scene__backdrop-image {
+  object-fit: cover;
+  filter: blur(2px);
+  transform:
+    translate(
+      calc((0.5 - var(--backdrop-x)) * var(--backdrop-scale) * 100%),
+      calc((0.5 - var(--backdrop-y)) * var(--backdrop-scale) * 100%)
+    )
+    scale(var(--backdrop-scale));
+  animation: work-scene-backdrop-in 900ms $ease-editorial;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes work-scene-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.work-scene__copy,
+.work-scene__window,
+.work-scene__controls {
+  position: relative;
+}
+
+.work-scene__copy {
+  @include min(bp(md)) {
+    align-self: center;
+  }
+}
+
+.work-scene__title {
+  margin: 0;
+  font-size: clamp(#{font-size(2xl)}, 3vw, #{font-size(3xl)}); // 32 -> 40px
+  font-weight: font-weight(medium);
+  line-height: line-height(hairline);
+  letter-spacing: tracking(closer);
+  color: inherit;
+}
+
+.work-scene__body {
+  margin: spacer(3) 0 0;
+  font-size: font-size(lg);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.work-scene__role {
+  margin: spacer(3) 0 0;
+  font-size: font-size(base);
+  line-height: line-height(normal);
+  color: color-mix(in srgb, var(--scene-on) 88%, transparent);
+}
+
+.work-scene__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: $control-min-size;
+  margin-top: spacer(5);
+  padding-inline: spacer(5);
+  border-radius: $radius-full;
+  background-color: var(--scene-on);
+  color: var(--scene-field);
+  font-size: font-size(base);
+  font-weight: font-weight(medium);
+  text-decoration: none;
+  transition: scale 240ms $ease-editorial, color 700ms $ease-editorial;
+
+  @include press-feedback;
+
+  &:focus-visible {
+    outline: $focus-ring-width solid var(--scene-on);
+    outline-offset: $focus-ring-width;
+  }
+
+  @include hover-capable {
+    &:hover {
+      color: var(--scene-field);
+      scale: 1.03;
+    }
+  }
+}
+
+.work-scene--light .work-scene__cta,
+.work-scene--light .work-scene__cta:hover {
+  color: var(--scene-field);
+}
+
+.work-scene__window {
+  display: block;
+  overflow: hidden;
+  border-radius: $radius-card-glass;
+  aspect-ratio: 4 / 5;
+
+  @include min(bp(md)) {
+    aspect-ratio: 16 / 10;
+    align-self: center;
+    justify-self: end;
+    width: 100%;
+  }
+
+  // Fits the space the copy and the bottom row leave. Unrolls downwards as
+  // the field rises, the template's counter-wipe.
+  @include scenes-pinned {
+    width: min(100%, calc((100svh - #{spacer(9) + spacer(5) + spacer(9) + spacer(5)}) * 1.6));
+    clip-path: inset(
+      0 0 calc((1 - clamp(0, (var(--scene-enter) - 0.25) / 0.75, 1)) * 100%) 0 round #{$radius-card-glass}
+    );
+  }
+}
+
+.work-scene__picture {
+  position: absolute;
+  inset: 0;
+
+  @include scenes-pinned {
+    transform: scale(calc(1.18 - 0.18 * var(--scene-enter)));
+    transform-origin: 50% 0;
+  }
+}
+
+.work-scene--switch .work-scene__window {
+  aspect-ratio: 16 / 10;
+}
+
+.work-scene__frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+// One app stepping forward: shared chrome holds still, the rest dissolves.
+.work-scene__frame--fade {
+  opacity: 0;
+  transition: opacity $duration-ui $ease-snappy;
+
+  &.work-scene__frame--shown {
+    opacity: 1;
+  }
+}
+
+// Separate sites: each wipes up over the last.
+.work-scene__frame--wipe {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 800ms $ease-editorial;
+
+  &.work-scene__frame--shown {
+    clip-path: inset(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+// Phones: crop to the form panel, which starts about a third of the way in.
+.work-scene--journey .work-scene__frame {
+  @include max(bp(md)) {
+    width: 190%;
+    left: -62%;
+  }
+}
+
+.work-scene__pan {
+  width: 190%;
+  transform: translateY(var(--scene-pan-rest));
+
+  @include scenes-pinned {
+    transform: translateY(var(--scene-pan));
+  }
+
+  @include max(bp(md)) {
+    margin-left: -16%;
+  }
+
+  @include min(bp(md)) {
+    width: 100%;
+  }
+}
+
+.work-scene__pan-image {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+.work-scene--phones .work-scene__window {
+  aspect-ratio: 648 / 1426;
+
+  @include min(bp(md)) {
+    aspect-ratio: 2024 / 1426;
+  }
+
+  @include scenes-pinned {
+    width: min(100%, calc((100svh - #{spacer(9) + spacer(5) + spacer(9) + spacer(5)}) * 1.419));
+  }
+}
+
+.work-scene__phones {
+  display: block;
+  // Source is 2024px wide: screens repeat every 648px, the first crop starts
+  // 40px in so each one sits centred in the window.
+  width: 312.35%;
+  max-width: none;
+  height: auto;
+  transform: translateX(calc(-1.976% - var(--scene-screen) * 32.016%));
+  transition: transform 400ms $ease-editorial;
+
+  @include min(bp(md)) {
+    width: 100%;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.work-scene__controls {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: spacer(5);
+
+  @include min(bp(md)) {
+    grid-column: 1 / -1;
+  }
+
+  // Leaves the corner to the thumbnail strip.
+  @include scenes-pinned {
+    padding-right: 340px;
+  }
+}
+
+.work-scene--phones .work-scene__controls {
+  @include min(bp(md)) {
+    display: none;
+  }
+}
+
+// Keeps the picture at the same height in scenes without controls.
+.work-scene--page .work-scene__stage,
+.work-scene--phones .work-scene__stage {
+  @include scenes-pinned {
+    padding-bottom: calc(#{spacer(5)} + #{$control-min-size} + #{spacer(5)});
+    grid-template-rows: 1fr;
+  }
+}
+
+.work-scene__control {
+  min-height: $control-min-size;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: font-size(base);
+  color: color-mix(in srgb, var(--scene-on) 88%, transparent);
+  cursor: pointer;
+  transition: color $transition-fast;
+
+  &[aria-pressed='true'] {
+    color: var(--scene-on);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+  }
+
+  &:focus-visible {
+    outline: $focus-ring-width solid var(--scene-on);
+    outline-offset: $focus-ring-offset;
+  }
+
+  @include hover-capable {
+    &:hover {
+      color: var(--scene-on);
+    }
+  }
+}
+
+// Thumbnail strip: one nav over every scene, bottom right. The nav spans the
+// whole run of scenes and the list sticks inside it, so it stops where they do.
+.work-scenes__strip {
+  display: none;
+
+  @include scenes-pinned {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+}
+
+.work-scenes__thumbs {
+  position: sticky;
+  top: calc(100svh - #{spacer(5)} - #{$scene-thumb-height});
+  display: flex;
+  gap: spacer(1);
+  width: fit-content;
+  margin: 0 clamp(#{spacer(5)}, 4vw, #{spacer(9)}) 0 auto;
+  padding: 0;
+  list-style: none;
+  pointer-events: auto;
+}
+
+.work-scenes__thumb {
+  display: block;
+  width: 72px;
+  height: $scene-thumb-height;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity $transition-base;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  &[aria-current] {
+    opacity: 1;
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    outline: $focus-ring-width solid color(paper);
+    outline-offset: $focus-ring-offset;
+  }
+
+  @include hover-capable {
+    &:hover {
+      opacity: 1;
+    }
+  }
+}
+
+// Index: projects carried by their name, not by a weak thumbnail.
+.work-index__heading {
+  margin: spacer(12) 0 spacer(5);
+  font-size: clamp(#{font-size(xl)}, 3vw, #{font-size(2xl)}); // Same step as a project name.
+  font-weight: font-weight(medium);
+  line-height: line-height(snug);
+  letter-spacing: tracking(headline);
+  color: color(paper);
+}
+
+.work-index {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-index__item {
+  border-top: 1px solid color-mix(in srgb, color(cream) 16%, transparent);
+
+  &:last-child {
+    border-bottom: 1px solid color-mix(in srgb, color(cream) 16%, transparent);
+  }
+}
+
+.work-index__link {
+  display: grid;
+  gap: spacer(1);
+  padding-block: spacer(5);
+  color: color(paper);
+  text-decoration: none;
+
+  @include min(bp(md)) {
+    grid-template-columns: 5fr 4fr 3fr;
+    align-items: baseline;
+    gap: spacer(5);
+  }
+
+  &:focus-visible {
+    outline: $focus-ring-width solid color(paper);
+    outline-offset: $focus-ring-offset;
+  }
+
+  @include hover-capable {
+    &:hover {
+      color: color(paper);
+      text-decoration: none;
+    }
+
+    &:hover .work-index__title {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.14em;
+    }
+  }
+}
+
+.work-index__title {
+  font-size: clamp(#{font-size(lg)}, 2.4vw, #{font-size(xl)}); // 20 -> 24px
+  font-weight: font-weight(regular);
+  line-height: line-height(snug);
+  letter-spacing: tracking(headline);
+}
+
+.work-index__body {
+  font-size: font-size(base);
+  line-height: line-height(normal);
+}
+
+.work-index__role {
+  font-size: font-size(base);
+  line-height: line-height(normal);
+  color: color-mix(in srgb, color(cream) 70%, transparent);
+}

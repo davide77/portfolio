@@ -318,3 +318,25 @@ main#main {
     }
   }
 }
+
+// Over the full-bleed work scenes (WorkScenes sets the attribute) the links
+// lie in one row, clear of the picture below.
+:root[data-nav-scene] .app-sticky-nav__nav-list {
+  flex-direction: row;
+  gap: spacer(5);
+}
+
+// On a light scene the cream bar turns ink.
+:root[data-nav-scene='light'] .app-sticky-nav {
+  a,
+  a *,
+  .app-sticky-nav__center {
+    color: color(ink);
+  }
+
+  .app-sticky-nav__nav-link::after,
+  .app-sticky-nav__burger::before,
+  .app-sticky-nav__burger::after {
+    background-color: color(ink);
+  }
+}

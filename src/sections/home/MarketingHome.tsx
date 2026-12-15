@@ -3,14 +3,14 @@ import { CapabilitiesSection } from "@/components/sections/home/CapabilitiesSect
 import { HeroSection } from "@/components/sections/home/HeroSection";
 import { BrandsMarquee } from "@/components/sections/home/BrandsMarquee";
 import { StatsBand } from "@/components/sections/home/StatsBand";
-import { WorkBento } from "@/components/sections/home/WorkBento";
+import { WorkStages } from "@/components/sections/home/WorkStages";
 import { AboutStrip } from "@/components/sections/home/AboutStrip";
 import { SectionDivider } from "@/components/motion/SectionDivider";
 
 // Single-page portfolio. Seven numbered sections + closer, mirroring the
 // Figma source of truth (bCjl4LmfZrxceEzNOfWH6J · ③ Home / Desktop).
 // /work/[slug] stays as real routes. Long-form archive lives at /lab.
-// AISection + ReceiptsSection components stay in the tree (unhooked) in
+// AISection + ReceiptsSection + WorkBento components stay in the tree (unhooked) in
 // case they return.
 export function MarketingHome() {
   // Vertical rhythm comes from each section's own padding-block. The
@@ -29,7 +29,7 @@ export function MarketingHome() {
       </div>
       <SectionDivider />
       <div id="work">
-        <WorkBento />
+        <WorkStages />
       </div>
       <SectionDivider />
       <div id="capabilities">

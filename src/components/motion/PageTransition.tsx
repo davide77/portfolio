@@ -75,7 +75,14 @@ export function PageTransition({ children }: PageTransitionProps) {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      const el = (e.target as Element | null)?.closest?.(`[${TRANSITION_SLUG_ATTR}]`);
+      const target = e.target as Element | null;
+      // A link elsewhere in a scene opens from that scene's picture.
+      const el =
+        target?.closest?.(`[${TRANSITION_SLUG_ATTR}]`) ??
+        target
+          ?.closest?.("a")
+          ?.closest("[data-transition-scope]")
+          ?.querySelector(`[${TRANSITION_SLUG_ATTR}]`);
       const slug = el?.getAttribute(TRANSITION_SLUG_ATTR);
       if (!el || !slug) return;
       const { top, left, right, bottom } = el.getBoundingClientRect();

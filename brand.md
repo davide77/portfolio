@@ -97,11 +97,15 @@ A single italic emphasis word on the hero headline and a single italic emphasis 
 
 Wired via the `--hero-emphasis-color` CSS custom property on the emphasis-word class so the rule lives in component SCSS, not inline. Any other CSS reference to an orb-ramp colour is a bug.
 
+### Client colour fields (home "Selected work" only, 2026-12-15)
+
+Each lead project in the home work section fills the screen with **that client's own colour**, taken from the work itself. These are not our brand colours. They live only in `src/constants/content/work-stages.ts`, reach CSS as `--scene-field`, and never appear in nav, buttons outside the scene, type on ink, or any other section. Type on a field is Paper or Ink, at 4.5:1 or better.
+
 ### Rules
 
 - Dominant: ink on large bands, paper for canvas, forest for actions. Support: white cards, stone for meta. Signal only for accents and hover states on light backgrounds, never as small caps text on ink (use cream for meta on ink for contrast).
 - Personal name / wordmark: ink or forest on light; white or paper on ink. No gradient on the name.
-- No colours outside this palette.
+- No colours outside this palette, except the client colour fields above.
 
 ## Typography
 
