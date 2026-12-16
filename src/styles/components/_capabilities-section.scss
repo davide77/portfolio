@@ -4,8 +4,7 @@
 // Paper surface, full-width 96px section padding. 6 white tiles in a
 // 3x2 grid joined by a 1px hairline (the ink/0.1 wrapper background
 // shows through the 1px gap between tiles). Each tile renders an
-// 11px JBM numeral, an 18px DM Sans title, a flexible spacer and an
-// 11px JBM Medium stack chip pinned to the bottom.
+// 18px title, a flexible spacer and a 13px stack line pinned to the bottom.
 .capabilities-section {
   padding-block: spacer(11); // 96px
   background-color: color(paper);
@@ -61,11 +60,9 @@
 
 .capabilities-section__stack {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xxs); // 11px
+  font-family: $font-family-body;
+  font-size: font-size(sm-tight); // 13px
   font-weight: font-weight(medium);
   line-height: line-height(normal);
-  letter-spacing: tracking(caps);
-  text-transform: uppercase;
   color: color(signal-strong);
 }

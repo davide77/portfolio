@@ -1,16 +1,12 @@
 // Typography tokens. Mirror Figma source of truth (file bCjl4LmfZrxceEzNOfWH6J).
-// CSS variables --font-body and --font-mono are injected by next/font in
+// The CSS variable --font-body is injected by next/font in
 // src/app/layout.tsx. The accessors here (font-size, font-weight,
 // line-height, tracking) generate matching utility classes via
 // base/_base.scss.
 
-// Two typefaces, per Figma:
-//   DM Sans       -> headlines, body, navigation (default).
-//   JetBrains Mono -> eyebrows, micro caps, vertical tags, dl labels.
+// One typeface, per brand.md: DM Sans for everything.
 $font-family-body: var(--font-body), system-ui, sans-serif;
 $font-family-headline: $font-family-body;
-$font-family-mono: var(--font-mono), "JetBrains Mono", ui-monospace, "SFMono-Regular",
-  Menlo, Consolas, monospace;
 
 // Numeric keys are kept as semantic names; px values mirror Figma exactly.
 // Scale (rem at 16px root):
@@ -106,8 +102,6 @@ $line-heights: (
 // kerning. These are in `em` so they scale with fluid (clamp) type: a
 // fixed -2px is right at 80px but far too tight once the hero shrinks
 // to 32px on a phone. Each em value equals the Figma px at its design size.
-// Positive (caps): paired with small uppercase text at fixed sizes, so
-// they stay in px.
 $letter-spacings: (
   // Negative - display (em; Figma px / design size in comments)
   headline:     -0.02em,   // -0.76px at 38px section head H2
@@ -116,14 +110,6 @@ $letter-spacings: (
   hero:         -0.025em,  // -2px at 80px hero H1
   closer:       -0.03em,   // -2.64px at 88px closer H1
   stat:         -0.04em,   // -3.2px at 80px stat numerals
-  // Positive - caps
-  chip:         1.2px,     // 12px DM Sans chips
-  meta:         2.2px,     // 11px placeholder caps
-  caps:         2.42px,    // 11/12px JBM micro caps (default)
-  caps-md:      2.64px,    // 12px JBM closer reply caption
-  eyebrow:      3.36px,    // 12px JBM eyebrow (standard)
-  eyebrow-hero: 3.6px,     // 12px JBM hero eyebrow
-  vert:         4.95px,    // 11px JBM vertical EST tag
 );
 
 @function tracking($name) {

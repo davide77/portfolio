@@ -114,7 +114,6 @@ export function AppStickyNav({
                         href={item.href}
                         className={cx(
                           "app-sticky-nav__nav-link",
-                          "uppercase",
                           active && "app-sticky-nav__nav-link--active",
                           ink ? "app-sticky-nav__nav-link--ink" : "app-sticky-nav__nav-link--paper",
                         )}

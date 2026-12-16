@@ -1,19 +1,16 @@
 @use '../abstracts' as *;
 
-// Numbered eyebrow row. Figma source of truth: ③ Patterns / Section head.
-// JetBrains Mono Medium 12px, tracking 3.36px, uppercase. Two-tone:
-// accent number + muted label. Surface variant swaps the palette.
+// Eyebrow row above a section heading: DM Sans medium 14px, sentence case,
+// no tracking (brand.md). Surface variant swaps the palette.
 .eyebrow-label {
   display: inline-flex;
   align-items: center;
   gap: spacer(3); // Figma uses 10px; spacer(3)=12px is the closest token.
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xs);
+  font-family: $font-family-body;
+  font-size: font-size(sm);
   font-weight: font-weight(medium);
   line-height: line-height(normal);
-  letter-spacing: tracking(eyebrow);
-  text-transform: uppercase;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 

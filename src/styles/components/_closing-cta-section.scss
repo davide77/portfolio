@@ -35,11 +35,9 @@
 
 .closing-cta-section__meta {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xs); // 12px
+  font-family: $font-family-body;
+  font-size: font-size(sm); // 14px
   font-weight: font-weight(regular);
-  letter-spacing: tracking(caps-md); // 2.64px
-  text-transform: uppercase;
   color: color-mix(in srgb, color(cream) 60%, transparent);
 }
 
@@ -67,12 +65,10 @@
 
 .closing-cta-section__contact-label {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xxs); // 11px
+  font-family: $font-family-body;
+  font-size: font-size(sm-tight); // 13px
   font-weight: font-weight(medium);
-  letter-spacing: tracking(caps); // 2.42px
-  text-transform: uppercase;
-  color: color(stone);
+  color: color-mix(in srgb, color(cream) 70%, transparent);
 }
 
 .closing-cta-section__contact-value {
@@ -107,10 +103,8 @@
   flex-wrap: wrap;
   padding-top: spacer(5); // 24px above the rule (border-top below)
   border-top: 1px solid color-mix(in srgb, color(cream) 16%, transparent);
-  font-family: $font-family-mono;
-  font-size: font-size(xxs); // 11px
+  font-family: $font-family-body;
+  font-size: font-size(sm-tight); // 13px
   font-weight: font-weight(regular);
-  letter-spacing: tracking(caps); // 2.42px
-  text-transform: uppercase;
   color: color-mix(in srgb, color(cream) 55%, transparent);
 }

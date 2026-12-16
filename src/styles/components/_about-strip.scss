@@ -4,7 +4,7 @@
 // Portrait (320x400, ink-2 placeholder bg) left, copy column right.
 // Copy stack uses the SectionHead atom for eyebrow + 56px H2, then
 // two 18px paragraphs, three pill chips, and a 4-column meta strip
-// of JBM Medium 11px labels + 14px DM Sans bodies.
+// of 13px labels + 14px bodies.
 .about-strip {
   padding-block: spacer(11); // 96px
   background-color: color(ink);
@@ -77,10 +77,8 @@
   border-radius: $radius-full;
   border: 1px solid color-mix(in srgb, color(paper) 45%, transparent);
   font-family: $font-family-body;
-  font-size: font-size(xs); // 12px
+  font-size: font-size(sm-tight); // 13px
   font-weight: font-weight(medium);
-  letter-spacing: tracking(chip); // 1.2px
-  text-transform: uppercase;
   color: color(paper);
   text-decoration: none;
   transition: border-color 240ms ease;
@@ -99,7 +97,7 @@
 }
 
 // 4-column meta strip beneath the chips. Figma: hairline top, 32px gap,
-// JBM Medium 11px label tracking-caps + 14px DM Sans body. Collapses
+// 13px medium label + 14px body. Collapses
 // 4 -> 2 -> 1 via container queries on the about strip.
 .about-strip__meta {
   display: grid;
@@ -126,12 +124,10 @@
 
 .about-strip__meta-label {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xxs); // 11px
+  font-family: $font-family-body;
+  font-size: font-size(sm-tight); // 13px
   font-weight: font-weight(medium);
   line-height: line-height(normal);
-  letter-spacing: tracking(caps); // 2.42px
-  text-transform: uppercase;
   color: color-mix(in srgb, color(cream) 65%, transparent);
 }
 

@@ -8,7 +8,7 @@ type EyebrowLabelProps = {
   className?: string;
 };
 
-/** Eyebrow row (JetBrains Mono caps) above a section heading. Plain label, no section number. */
+/** Eyebrow row above a section heading. Plain label, no section number. */
 export function EyebrowLabel({ children, surface = "ink", className }: EyebrowLabelProps) {
   return (
     <p className={cx("eyebrow-label", `eyebrow-label--${surface}`, className)}>

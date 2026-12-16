@@ -55,31 +55,31 @@ export const CAPABILITIES = [
   {
     title: "Front-end architecture",
     body: "Enterprise-scale React and TypeScript platforms, from multi-market luxury ecommerce to regulated lending journeys. Type-safe component systems, SCSS architecture teams adopt, and a performance budget held on every release.",
-    stack: "NEXT.JS, REACT, TYPESCRIPT, SCSS",
+    stack: "Next.js, React, TypeScript, SCSS",
   },
   {
     title: "AI-enabled engineering",
     body: "Claude Code as the primary engineering agent, Gemini over MCP for a second opinion, reusable agent skills and repository-level instructions. Agent output goes through the same review, typing, tests and CI as any other code.",
-    stack: "CLAUDE CODE, MCP, AGENT SKILLS",
+    stack: "Claude Code, MCP, agent skills",
   },
   {
     title: "Accessibility",
     body: "WCAG 2.1 AA on every shipped flow. Keyboard pass, contrast checks and reduced motion in the definition of done. 500,000+ residents on bristol.gov.uk.",
-    stack: "AXE, NVDA, VOICEOVER, LIGHTHOUSE",
+    stack: "axe, NVDA, VoiceOver, Lighthouse",
   },
   {
     title: "Design systems",
     body: "Tokens mirrored across brand book, Figma library, and SCSS. The same name in three places. Components documented in Storybook, from bristol.gov.uk to Gafferboard.",
-    stack: "FIGMA, STORYBOOK, SCSS",
+    stack: "Figma, Storybook, SCSS",
   },
   {
     title: "Ecommerce and full-stack delivery",
     body: "Headless Shopify and WordPress, Node.js and Express APIs, Stripe payments and webhooks, role-based access. Comfortable owning the API contract, the build pipeline, and the conversion metrics that prove the thing worked.",
-    stack: "SHOPIFY, NODE, STRIPE, VERCEL",
+    stack: "Shopify, Node, Stripe, Vercel",
   },
   {
     title: "WebGL and motion",
     body: "GLSL shaders for the glass DD on the home hero, Framer Motion and GSAP for interface motion. Render loop paused on visibility change, reduced motion respected.",
-    stack: "THREE.JS, GLSL, GSAP",
+    stack: "Three.js, GLSL, GSAP",
   },
 ] as const;

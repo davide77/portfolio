@@ -7,7 +7,7 @@
   z-index: calc(#{z(sticky)} - 40);
   overflow: hidden;
   padding-block: spacer(9);
-  // Scroll-linked: ink surface -> cream, cream text -> ink, in lockstep
+  // Ink surface -> cream, cream text -> ink, in lockstep
   // with --footer-wash. At 0 this is the original dark footer.
   background-color: color-mix(
     in srgb,

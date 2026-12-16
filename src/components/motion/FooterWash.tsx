@@ -1,18 +1,16 @@
 "use client";
 
 import { useEffect } from "react";
-import { FOOTER_WASH_RAMP_VH } from "@/constants/config";
+import { FOOTER_WASH_TRIGGER_VH } from "@/constants/config";
 
 /**
- * Scroll-linked cream wash. As the viewport nears the bottom of the
- * document, a single 0 -> 1 progress value is written to the
- * `--footer-wash` custom property on <html>. SCSS reads it to fade in a
- * fixed cream veil and color-mix the footer + sticky nav from their dark
- * theme toward ink, so the whole layout washes to cream and the
- * contrast flips in lockstep with scroll. Scrolling back up reverses it.
+ * Cream wash. Near the bottom of the document `--footer-wash` on <html>
+ * flips from 0 to 1, and SCSS eases that change over a fraction of a second:
+ * a fixed cream veil fades in while the footer flips from dark to ink text.
+ * Scrolling back up reverses it.
  *
- * One rAF read + one style write per frame, no React re-render. The
- * loop is frame-synced so it tracks Lenis smooth scrolling exactly.
+ * The frame loop keeps it in step with Lenis and with height changes; the
+ * style is only written when the state changes, with no React re-render.
  * `prefers-reduced-motion` opts out entirely (no veil, calm dark footer).
  */
 export function FooterWash() {
@@ -24,23 +22,15 @@ export function FooterWash() {
 
     const root = document.documentElement;
     let frameId = 0;
-    let last = -1;
+    let washed = false;
 
     const tick = () => {
-      const ramp = window.innerHeight * FOOTER_WASH_RAMP_VH;
       const distanceToBottom =
         root.scrollHeight - (window.scrollY + window.innerHeight);
-      const raw = ramp <= 0 ? 1 : 1 - distanceToBottom / ramp;
-      const linear = Math.min(1, Math.max(0, raw));
-      // Ease-in (quadratic): the page holds its dark theme through most
-      // of the ramp, then flips to cream late and fast. This keeps the
-      // grey mid-tone window short instead of a long muddy crossfade.
-      const progress = linear * linear;
-      // Quantise so we only touch the DOM when the value visibly moves.
-      const next = Math.round(progress * 1000) / 1000;
-      if (next !== last) {
-        last = next;
-        root.style.setProperty("--footer-wash", String(next));
+      const next = distanceToBottom <= window.innerHeight * FOOTER_WASH_TRIGGER_VH;
+      if (next !== washed) {
+        washed = next;
+        root.style.setProperty("--footer-wash", next ? "1" : "0");
       }
       frameId = window.requestAnimationFrame(tick);
     };

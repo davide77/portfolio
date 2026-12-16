@@ -29,13 +29,11 @@ export const INTRO = {
 } as const;
 
 /**
- * Footer wash: how far before the bottom of the page the cream
- * transition starts, measured in viewport heights. 0.45 keeps the page
- * dark and legible until the footer itself scrolls into view, then
- * washes to cream fast over the last stretch of scroll so the contrast
- * flip lands right as you reach the bottom rather than a screen early.
+ * Footer wash: how close to the bottom of the page, in viewport heights, the
+ * theme flips from ink to cream. It is a timed flip, not a scroll-linked
+ * blend, so the page never rests on a grey mid-tone nobody can read.
  */
-export const FOOTER_WASH_RAMP_VH = 0.45;
+export const FOOTER_WASH_TRIGGER_VH = 0.2;
 
 /**
  * Sticky nav auto-hide. Always shown above `revealTopPx` (hero in view).

@@ -201,9 +201,7 @@
   padding: 6px 14px;
   border-radius: $radius-full;
   border: 1px solid color-mix(in srgb, color(paper) 45%, transparent);
-  font-size: font-size(xs);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: font-size(sm-tight);
   font-weight: font-weight(medium);
   color: color(paper);
   text-decoration: none;

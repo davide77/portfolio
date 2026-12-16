@@ -1,11 +1,18 @@
 @use '../abstracts' as *;
 
-// Scroll-linked cream wash. FooterWash.tsx writes 0 -> 1 to
-// --footer-wash on <html> as the viewport nears the bottom of the
-// document. Default 0 so SSR / reduced-motion render the normal dark
-// theme with no flash.
+// Cream wash. FooterWash.tsx flips --footer-wash on <html> between 0 and 1
+// near the bottom of the document. Registering it as a number lets the flip
+// ease over 260ms; browsers without @property just switch instantly.
+// Default 0 so SSR / reduced-motion render the normal dark theme.
+@property --footer-wash {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
 :root {
   --footer-wash: 0;
+  transition: --footer-wash 260ms ease-out;
 }
 
 // Full-viewport cream sheet. The dark page (main#main is the ink
@@ -53,6 +60,14 @@ $wash-control-border: color-mix(
 // content fading behind a translucent overlay. The nav sits above this
 // (z(sticky)) and is intentionally left untouched.
 .footer-wash-zone {
+  // Orb flare is for ink only (1.42:1 on paper), so the emphasis word
+  // settles on Signal strong (4.65:1) when the surface turns to paper.
+  --hero-emphasis-color: color-mix(
+    in srgb,
+    #{color(orb-flare)},
+    #{color(signal-strong)} calc(var(--footer-wash, 0) * 100%)
+  );
+
   position: relative;
   z-index: calc(#{z(sticky)} - 40);
 
@@ -100,6 +115,7 @@ $wash-control-border: color-mix(
   }
 
   .closing-cta-section__meta,
+  .closing-cta-section__contact-label,
   .closing-cta-section__footer {
     color: $wash-text-muted;
   }

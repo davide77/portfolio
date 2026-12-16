@@ -2,7 +2,7 @@ import { SITE } from "@/constants/site";
 
 export const HOME_CLOSER = {
   body: "I read every brief, even the ones I cannot take. Hiring a senior IC or lead front-end, or you want a technical partner from discovery to deploy? The address below lands in my inbox.",
-  meta: "REPLIES WITHIN 48 HOURS, LONDON TIME",
+  meta: "Replies within 48 hours, London time",
   emailLabel: "Email",
   linkedinLabel: "LinkedIn",
   githubLabel: "GitHub",
@@ -10,8 +10,8 @@ export const HOME_CLOSER = {
   linkedinDisplay: "linkedin.com/in/davidedomenghini",
   githubHref: "https://github.com/davide77",
   githubDisplay: "github.com/davide77",
-  footerLeft: "davide domenghini, 2026",
-  footerRight: "building for the web since 2006",
+  footerLeft: "Davide Domenghini, 2026",
+  footerRight: "Building for the web since 2006",
 } as const;
 
 export const CONTACT_PAGE = {

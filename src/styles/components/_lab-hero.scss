@@ -1,6 +1,6 @@
 @use '../abstracts' as *;
 
-// /lab hero - Figma ⑤ Lab / Desktop: centred H1 + caps row over the orb
+// /lab hero - Figma ⑤ Lab / Desktop: centred H1 + subhead over the orb
 // field. Archive and era bands below stay left-aligned in the content well.
 // WebGL canvas is unchanged (see LabHeroCanvas).
 
@@ -36,10 +36,8 @@
 
 .lab-hero__eyebrow {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xs);
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  font-family: $font-family-body;
+  font-size: font-size(sm);
   color: color(orb-glow);
 }
 
@@ -67,10 +65,8 @@
 .lab-hero__subhead {
   margin: 0;
   max-width: 72ch;
-  font-family: $font-family-mono;
-  font-size: font-size(xs);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: $font-family-body;
+  font-size: font-size(sm);
   color: color-mix(in srgb, color(cream) 70%, transparent);
 }
 

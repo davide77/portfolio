@@ -15,7 +15,7 @@ export const LAB_HERO_COPY = {
   headlineBefore: "Twenty years",
   headlineEmphasis: "of receipts.",
   headlineAfter: " And a place to keep experimenting.",
-  subhead: "SAP, SKY, MEDIA, AUTOMOTIVE, CHARITY, AGENCY, CREATIVE CODING",
+  subhead: "SAP, Sky, media, automotive, charity, agency, creative coding",
   verticalEdge: "CREATIVE CODING AND GRASSROOTS, SINCE 2006",
 } as const;
 

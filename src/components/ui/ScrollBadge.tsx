@@ -33,8 +33,9 @@ export function ScrollBadge() {
             d={`M 48,48 m -${R},0 a ${R},${R} 0 1,1 ${R * 2},0 a ${R},${R} 0 1,1 -${R * 2},0`}
           />
         </defs>
-        <text className="scroll-badge__text" fontSize={7} letterSpacing="0.22em">
-          <textPath href="#scroll-badge-path" startOffset="0%">
+        <text className="scroll-badge__text">
+          {/* textLength spreads the words round the ring, less a word space at the join. */}
+          <textPath href="#scroll-badge-path" startOffset="0%" textLength={2 * Math.PI * R - 8}>
             {SCROLL_BADGE.label}
           </textPath>
         </text>

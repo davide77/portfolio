@@ -21,17 +21,6 @@ const dmSans = localFont({
   fallback: ["system-ui", "Helvetica Neue", "Arial", "sans-serif"],
 });
 
-// JetBrains Mono powers every eyebrow, micro-caps label, vertical tag,
-// and dl key across the design system (per Figma source of truth).
-const jetBrainsMono = localFont({
-  src: "./fonts/jetbrains-mono-latin-wght-normal.woff2",
-  weight: "100 800",
-  style: "normal",
-  variable: "--font-mono",
-  display: "swap",
-  fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
-});
-
 export const metadata: Metadata = rootMetadata;
 
 export default function RootLayout({
@@ -40,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-GB" className={`${dmSans.variable} ${jetBrainsMono.variable}`} data-theme="paper">
+    <html lang="en-GB" className={dmSans.variable} data-theme="paper">
       {/* suppressHydrationWarning: Grammarly + other extensions inject
           data-* attributes on <body> after SSR. Per Next.js docs, the
           recommended fix is to suppress hydration warnings on the

@@ -45,12 +45,10 @@
 
 .hero-section__eyebrow {
   margin: 0;
-  font-family: $font-family-mono;
-  font-size: font-size(xs); // 12px
+  font-family: $font-family-body;
+  font-size: font-size(sm); // 14px
   font-weight: font-weight(regular);
   line-height: line-height(normal);
-  letter-spacing: tracking(eyebrow-hero); // 3.6px (Figma hero eyebrow)
-  text-transform: uppercase;
   color: color-mix(in srgb, color(cream) 60%, transparent);
 }
 
@@ -89,13 +87,11 @@
   color: var(--hero-emphasis-color, #{color(orb-flare)});
 }
 
-// Figma brand band: six clients, mono caps, 12px / 0.22em under the H1.
+// Positioning line under the H1.
 .hero-section__brand-band {
   margin: 0;
   max-width: 72ch;
-  font-size: font-size(xs);
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  font-size: font-size(sm);
   color: color-mix(in srgb, color(cream) 70%, transparent);
 }
 

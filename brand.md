@@ -93,7 +93,7 @@ A single italic emphasis word on the hero headline and a single italic emphasis 
 
 - exactly one emphasis word per surface (hero, closer)
 - the `<em>` inside the headline only - never body, eyebrow, meta, or button copy
-- ink-surface headlines only - never on paper
+- ink-surface headlines only - never on paper. When the closer washes to paper, its word changes to **Signal strong** `#b04f33`
 
 Wired via the `--hero-emphasis-color` CSS custom property on the emphasis-word class so the rule lives in component SCSS, not inline. Any other CSS reference to an orb-ramp colour is a bug.
 
@@ -111,7 +111,9 @@ Each lead project in the home work section fills the screen with **that client's
 
 - **DM Sans** - the single typeface. Titles, headlines, body, navigation, labels. Neutral, legible, modern.
 
-One typeface only. Hierarchy comes from **size and weight contrast**, not from a second face: big titles run light-to-medium weight at large sizes, body stays regular. No serif, no display face, no third font.
+One typeface only. Hierarchy comes from **size and weight contrast**, not from a second face: big titles run light-to-medium weight at large sizes, body stays regular. No serif, no mono, no display face, no second font.
+
+Small labels (eyebrows, tags, chips, nav, captions) are sentence case with normal letter spacing. No tracked capitals.
 
 Fallback:
 
